@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'" />
+    <title>DeltaMeshFlasher</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>DeltaMeshFlasher</h1>
+        <p class="tagline">Select a serial port and put the radio into DFU mode</p>
+      </div>
+      <button id="refresh" title="Rescan serial ports">⟳ Refresh</button>
+    </header>
+
+    <main>
+      <section id="port-list" aria-label="Serial ports"></section>
+
+      <section class="log-panel">
+        <h2>Log</h2>
+        <div id="log"></div>
+      </section>
+    </main>
+
+    <script src="../dist/renderer/renderer.js"></script>
+  </body>
+</html>
