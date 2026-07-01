@@ -32,7 +32,12 @@
       "perMachine": false
     },
     "mac": {
-      "target": "dmg",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": ["arm64", "x64"]
+        }
+      ],
       "category": "public.app-category.utilities"
     },
     "linux": {
@@ -40,7 +45,8 @@
       "category": "Utility"
     },
     "publish": {
-      "provider": "github"
+      "provider": "github",
+      "releaseType": "release"
     }
   },
   "dependencies": {
